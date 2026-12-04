@@ -1,0 +1,385 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 1170px;
+    margin: 0 auto;
+    outline: 1px solid red;
+
+}
+
+.navlist {
+    display: flex;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    gap: 50px;
+
+}
+
+.headercontainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 145px;
+
+
+
+}
+
+.infolist {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    display: flex;
+    gap: 50px;
+}
+
+.h3 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    width: 270px;
+    height: 16px;
+
+}
+
+.p {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    width: 270px;
+    height: 72px;
+}
+
+.h2 {}
+
+.logo {
+    color: #2196F3;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 26px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.logopart {
+    color: #000000;
+
+}
+
+
+.navlinks {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 2%;
+    font-variation-settings:
+        "wdth" 100;
+    color: #212121;
+    text-decoration: none;
+
+
+
+}
+
+
+.left_header_part {
+    display: flex;
+    gap: 93px;
+    align-items: center;
+}
+
+.active {
+    color: #2196F3;
+
+
+}
+
+
+.infolinks {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 2%;
+    font-variation-settings:
+        "wdth" 100;
+    color: #757575;
+    text-decoration: none;
+
+}
+
+.email {
+    color: #2196F3
+}
+
+.hero_section {
+    background-color: #2F303A;
+    height: 535px;
+    text-align: center;
+
+}
+
+.business_ideas {
+    color: #FFFFFF;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 44px;
+    font-weight: 900;
+    font-style: normal;
+    letter-spacing: 6%;
+    margin: 0 auto;
+    font-variation-settings:
+        "wdth" 100;
+    width: 696px;
+    padding-top: 135px;
+
+}
+
+.order_service {
+    background-color: #2196F3;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    height: 50px;
+    margin-top: 30px;
+    width: 216px;
+    height: 50px;
+    text-align: center;
+}
+
+
+.planscontainer {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    font-style: normal;
+    color: #757575;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 94px 16px 16px;
+    
+}
+
+.paragraf {
+    width: 270px;
+}
+
+.plantitle {
+    color: #212121;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+    margin-bottom: 10px;
+
+}
+
+.workimages {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+    padding-bottom: 94px;
+}
+
+.images {
+    width: 370px;
+    height: 294px;
+    
+}
+
+.worktitle {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 36px;
+    color: #212121;
+    margin-bottom: 50px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+    padding-top: 94px;
+}
+
+
+.teamtitle {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 36px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+    color: #212121;
+    padding-top: 94px;
+
+}
+
+.teamimg {
+    width: 270px;
+    height: 260px;
+    margin-bottom: 30px;
+    object-fit: cover;
+    object-position: center;
+
+
+}
+
+.olga_teaming {
+    object-position: left;
+}
+
+.mikola_teaming {
+    object-position: right;
+}
+
+.names {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 16px;
+    color: #212121;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.teams {
+    background-color: #F5F4FA;
+    padding-bottom: 94px;
+}
+
+.text {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 16px;
+    color: #212121;
+    margin-bottom: 0px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 3%;
+    font-variation-settings:
+        "wdth" 100;
+    color: #757575;
+    padding-bottom: 30px;
+    
+}
+
+.members {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.employees {
+    width: 270;
+    background-color: white;
+    box-shadow: 0px 2px 2px gray;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.information {
+    background-color: #2F303A;
+    padding: 60px 0;
+}
+
+.footerh2 {
+    color: #2196F3;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 26px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3%;
+    display: flex;
+    
+
+}
+
+.h2logo {
+    color: white;
+}
+
+.adress {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 14px;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    display: flex;
+    text-decoration: none;
+    color: #FFFFFF;
+    
+}
+
+
+.details {
+    color: rgba(255, 255, 255, .6);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 3%;
+    text-decoration: none;
+    display: flex;
+
+}
+
+.flexdirection {
+    display: flex;
+    gap: 9px;
+    flex-direction: column;
+    margin-top: 20px;
+}
