@@ -177,26 +177,27 @@ ul {
 
 
 .planscontainer {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    padding: 94px 16px 16px;
+
+
+}
+
+.paragraf {
+    width: 270px;
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
     font-size: 14px;
     line-height: 24px;
     font-weight: 400;
     font-style: normal;
-    color: #757575;
     letter-spacing: 3%;
     font-variation-settings:
         "wdth" 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    padding: 94px 16px 16px;
-    
-}
-
-.paragraf {
-    width: 270px;
+    color: #757575;
 }
 
 .plantitle {
@@ -224,7 +225,7 @@ ul {
 .images {
     width: 370px;
     height: 294px;
-    
+
 }
 
 .worktitle {
@@ -310,7 +311,7 @@ ul {
         "wdth" 100;
     color: #757575;
     padding-bottom: 30px;
-    
+
 }
 
 .members {
@@ -341,7 +342,7 @@ ul {
     font-style: normal;
     letter-spacing: 3%;
     display: flex;
-    
+
 
 }
 
@@ -360,7 +361,7 @@ ul {
     display: flex;
     text-decoration: none;
     color: #FFFFFF;
-    
+
 }
 
 
